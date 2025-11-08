@@ -1,0 +1,15 @@
+# ESP32 Bluetooth research / lab setup
+# Safe dependencies only — no radio emission code
+
+Arduino IDE >= 1.8.19
+ESP32 Board Package by Espressif Systems >= 2.0.5
+Core libraries (bundled with ESP32):
+    BLEDevice
+    BLEServer
+    BLEUtils
+    BLE2902
+    esp_bt
+    esp_bt_main
+    esp_gap_bt_api
+    WiFi
+    WebServer
